@@ -12,7 +12,7 @@ const CONFIG = {
    */
   base: '/',
   // Profile picture. Leave empty to use the GitHub avatar. To use a photo, put it in public/ and set e.g. '/photo.jpg'.
-  avatarUrl: '/avatar.svg',
+  avatarUrl: '/avatar.jpg',
   // Line under the name. Leave empty to use the GitHub bio.
   bio: 'Machine Learning Engineer · M.Sc. AI, Universität Passau',
   about: {
@@ -89,7 +89,7 @@ const CONFIG = {
     title: 'Majid Ahmad Khan | Machine Learning Engineer',
     description:
       'Machine Learning Engineer in Munich: computer vision, LLM and RAG systems, MLOps. M.Sc. Artificial Intelligence at Universität Passau.',
-    imageURL: '',
+    imageURL: 'https://code-mj12.github.io/og.jpg',
   },
   social: {
     linkedin: 'majidahmadkhan',
