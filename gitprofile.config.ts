@@ -114,7 +114,7 @@ const CONFIG = {
     email: 'majidahmadkhan01@gmail.com',
   },
   resume: {
-    fileUrl: '/Majid_Ahmad_Khan_CV.pdf', // built from germany_cvs/public_web (no phone number)
+    fileUrl: '', // built from germany_cvs/public_web (no phone number)
   },
   skills: [
     'Python',
